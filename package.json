@@ -1,0 +1,12 @@
+{
+  "name": "js_packaging_project",
+  "version": "1.0.0",
+  "description": "Simulated JavaScript packaging for production",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo 'Simulated build: JavaScript bundled and minified successfully!'",
+    "preview": "echo 'Simulated preview: Running production build.'"
+  },
+  "author": "Your Name",
+  "license": "ISC"
+}
